@@ -1,0 +1,215 @@
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box; /* Mencegah padding merusak ukuran layout */
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #fcfbf9; /* Putih ivory yang hangat, sangat estetik */
+}
+
+.wrapper {
+    width: 1100px;
+    margin: auto;
+    position: relative;
+}
+
+/* Navigasi - Elegan & Profesional */
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Memisahkan logo kiri & menu kanan tanpa float */
+    align-items: center;
+    height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.95); /* Efek semi-transparan modern */
+    z-index: 10;
+    border-bottom: 1px solid #1a2f4c; /* Navy gelap */
+}
+
+.logo a {
+    font-size: 32px;
+    font-weight: 800;
+    color: #1a2f4c; /* Deep Navy */
+    font-family: 'Playfair Display', 'Georgia', serif; /* Font serif yang cerdas dan berkelas */
+    letter-spacing: 1px;
+}
+
+/* Menu Navigasi Menggunakan Flexbox */
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 24px; /* Jarak antar menu */
+}
+
+nav ul li a {
+    color: #4a5568;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #c5a880; /* Sentuhan warna Warm Gold/Champagne */
+}
+
+/* Section General */
+section {
+    margin: auto;
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+    gap: 40px;
+}
+
+section img {
+    width: 450px;
+    height: auto;
+    border-radius: 8px; /* Sudut foto sedikit melengkung halus agar estetik */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Shadow lembut */
+}
+
+.kolom {
+    flex: 1;
+    padding: 20px 0;
+}
+
+/* Deskripsi kecil di atas judul */
+.kolom .deskripsi {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c5a880; /* Gold Accent */
+    margin-bottom: 10px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.kolom h2 {
+    font-family: 'Playfair Display', 'Georgia', serif; /* Ubah dari Comic Sans ke Serif Mewah */
+    font-weight: 700;
+    font-size: 42px;
+    margin-bottom: 25px;
+    color: #1a2f4c; /* Deep Navy */
+    line-height: 1.2;
+}
+
+.kolom p {
+    margin-bottom: 25px;
+    color: #5a6578;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Tombol Aksentuasi (Elegant Gold) */
+.tbl-pink {
+    background: #1a2f4c; /* Tombol utama Navy */
+    border: 1px solid #1a2f4c;
+    border-radius: 4px; /* Kotak dengan lengkungan minimalis profesional */
+    padding: 12px 28px;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 1px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.tbl-pink:hover {
+    background: #c5a880; /* Berubah jadi Gold saat hover */
+    border-color: #c5a880;
+    color: #ffffff;
+}
+
+/* About Layout Adjustment */
+#about {
+    margin-top: 100px;
+}
+
+/* Footer / Contact */
+#contact {
+    background: #1a2f4c; /* Deep Navy */
+    padding: 60px 0px;
+}
+/* About Layout Adjustment */
+#about {
+    margin-top: 100px;
+}
+
+/* Gallery */
+.gallery-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.kartu-gallery {
+    width: 20%;
+    margin: 20px;
+    text-align: center;
+}
+
+.kartu-gallery img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.kartu-gallery p {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    color: #1a2f4c;
+}
+
+/* Footer / Contact */
+#contact {
+    background: #1a2f4c;
+    padding: 60px 0px;
+}
+.footer {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    color: #e2e8f0;
+}
+
+.footer-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #c5a880; /* Judul footer warna Gold */
+}
+
+.footer-section p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+/* Copyright */
+#copyright {
+    text-align: center;
+    width: 100%;
+    padding: 30px 0px;
+    background: #112035; /* Navy yang lebih gelap lagi */
+    color: #94a3b8;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
